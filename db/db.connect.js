@@ -3,13 +3,21 @@ require("dotenv").config();
 
 const mongoUri= process.env.MONGODB;
 
-const initializeDatabase= async()=> {
-    await mongoose.connect(mongoUri).then(()=>{
-    console.log("Connected to database");
-})
-.catch((error)=>console.log("Error connecting to database", error));
+// const initializeDatabase= async()=> {
+//     await mongoose.connect(mongoUri).then(()=>{
+//     console.log("Connected to database");
+// })
+// .catch((error)=>console.log("Error connecting to database", error));
 
-}
+// }
+
+const initializeDatabase = async () => { 
+    try { 
+        console.log(mongoUri);
+        const connection = await mongoose.connect(mongoUri, { useNewUrlParser: true, useUnifiedTopology: true, });
+    if (connection) { console.log("connected succesfully"); } } 
+
+    catch (error) { console.log("connection failed", error); } };
 
 module.exports= {initializeDatabase};
 
