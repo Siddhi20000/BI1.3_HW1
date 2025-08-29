@@ -1,10 +1,12 @@
 // 1. Create an API with route "/books" to create a new book data in the books Database. Make sure to do error handling. Test your API with Postman. Add the following book:
 const express= require("express");
 const app= express();
+const cors = require("cors");
 
 const {initializeDatabase}= require("./db/db.connect");
 const Book= require("./models/book.models");
 
+app.use(cors());
 app.use(express.json());
 
 initializeDatabase();
