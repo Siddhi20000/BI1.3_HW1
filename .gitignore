@@ -1,4 +1,7 @@
-/models
+/models/hotel.models.js
+/models/hotels.models.js
+/models/movie.models.js
+/models/restaurant.models.js
 /node_modules
 .env
 /BE4.1_HW1.js
