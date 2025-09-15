@@ -14,7 +14,9 @@ const mongoUri= process.env.MONGODB;
 const initializeDatabase = async () => { 
     try { 
         console.log(mongoUri);
-        const connection = await mongoose.connect(mongoUri, { useNewUrlParser: true, useUnifiedTopology: true, });
+        const connection = await mongoose.connect(mongoUri, {
+            useNewUrlParser: true, useUnifiedTopology: true,
+        });
     if (connection) { console.log("connected succesfully"); } } 
 
     catch (error) { console.log("connection failed", error); } };
@@ -39,4 +41,6 @@ module.exports= {initializeDatabase};
 // ✅ imported the data from "movies.json" by using "readFileSync" method and get parsed data in "moviesData"
 // ✅ succesfully populated data to our database using seedData() function by creating a new instance for each object of moviesData array.
 // ✅ succesfully added movies data to database
+
+
 

@@ -1,4 +1,6 @@
+/models
 /node_modules
+.env
 /BE4.1_HW1.js
 /BE4.1_HW2.js
 /BE4.2_CW.js
@@ -10,10 +12,8 @@
 /BE4.4_CW.js
 /BE4.4_HW1.js
 /BE4.4_HW2.js
-/.vscode
 /index.js
-/models/
-.env
 /movies.json
+
 
 

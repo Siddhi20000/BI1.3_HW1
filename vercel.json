@@ -1,6 +1,6 @@
-{ 
-    "version": 2, 
-    "builds": [{ "src": "BE4_Assignment1.js", "use": "@vercel/node" }], 
-    "rewrites": [{ "source": "/(.*)", "destination": "BE4_Assignment1.js" }] 
+{
+    "version": 2,
+    "builds": [{"src": "createBook.js", "use": "@vercel/node"}],
+    "rewrites":[{"source": "/(.*)", "destination": "createBook.js" }]
 }
 
